@@ -6,6 +6,13 @@ Product identifiers in branded food and retail catalogs can differ in width, enc
 
 This repository presents the R product-matching workflow from my research assistantship with Professor Youngeun Lee at Boston College on food reformulation and retail sales. The demonstration follows my research methodology for UPC/GTIN normalization, product joins, and post-join validation. I use **synthetic USDA-style and Nielsen-style records** in place of the original research data. I packaged the workflow with portable CSV inputs, automated checks, and reproducible outputs. The documented fallback thresholds and benchmark are specific to this demonstration.
 
+## Start here
+
+- [Two-page programming supplement](supplement/UChicago_MSADS_Programming_Supplement.pdf) and [runnable R excerpt](supplement/supplement.R)
+- [Coverage summary](outputs/coverage_summary.csv), [quality diagnostics](outputs/quality_diagnostics.csv), and [data dictionary](data/README.md)
+
+To reproduce the analysis, use **Code → Download ZIP** and extract it, or clone the repository. Run the commands below from the folder containing `run_pipeline.R`.
+
 ## Run the project
 
 Use R 4.5.x or a later compatible release. From the project root, install the four packages once, then run the pipeline and tests.
@@ -15,13 +22,21 @@ Rscript -e 'install.packages(c("dplyr", "readr", "ggplot2", "stringdist"), repos
 Rscript run_pipeline.R
 Rscript tests/run_tests.R
 Rscript supplement/build.R
+Rscript supplement/supplement.R
 ```
 
 The install line uses POSIX shell quoting. In R or RStudio, run the `install.packages(...)` expression directly. The project was tested on Windows with R 4.5.2, dplyr 1.2.1, readr 2.2.0, ggplot2 4.0.5 and stringdist 0.9.17. The join uses `relationship` from dplyr 1.1.1 or newer. The PDF build uses `grid` and R with Cairo graphics support (`capabilities("cairo")`). It generates the runnable `supplement/supplement.R` and the two-page PDF. Run `Rscript supplement/supplement.R` from the project root to execute the excerpt and export `outputs/figures/supplement_coverage.png`. [Tested R session](outputs/session-info.txt)
 
+The R build prints the repository URL in the PDF. To reproduce the clickable link in the distributed PDF, run these commands after the R build. Python is used only for the PDF link.
+
+```sh
+python -m pip install pypdf==6.21.4
+python supplement/link_pdf.py
+```
+
 The CSV fixtures are included. Running `Rscript scripts/generate_demo_data.R` regenerates them deterministically and replaces the demo CSV copies. Run `Rscript scripts/benchmark.R` to reproduce the separate join timing experiment.
 
-For pinned dependencies, install `renv` from CRAN and run `renv::restore(prompt = FALSE)` in the project root. In an R session, call `renv::load()` before sourcing the scripts above to use that project library. The GitHub Actions workflow is configured to restore `renv.lock`, regenerate the fixtures, execute the pipeline and tests, and rebuild the supplement on Windows.
+For pinned R dependencies, install `renv` from CRAN and run `renv::restore(prompt = FALSE)` in the project root. Run `renv::activate()` to use the restored project library in subsequent `Rscript` processes. The GitHub Actions workflow uses `renv.lock` and runs the fixture generator, analysis, tests, PDF build, and chart export on Windows.
 
 ## Matching and validation
 

@@ -10,6 +10,7 @@ function_source <- function(path, name) {
 }
 
 page1 <- c(
+  '# https://github.com/WENCE27/usda-nielsen-product-matching',
   'library(dplyr)', 'library(ggplot2)',
   'source("R/project.R")', 'load_project()', '',
   '# Apply alternating GS1 weights from the rightmost body digit.',
