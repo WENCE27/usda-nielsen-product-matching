@@ -1,5 +1,7 @@
 # USDA–Nielsen product matching
 
+[![Reproduce R analysis](https://github.com/WENCE27/usda-nielsen-product-matching/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/WENCE27/usda-nielsen-product-matching/actions/workflows/reproduce.yml)
+
 Product identifiers in branded food and retail catalogs can differ in width, encoding and version. When a lookup silently duplicates rows or links an incompatible product, downstream food reformulation and sales analysis can assign sales to the wrong records. This R project demonstrates how to normalize identifiers, control join cardinality and report how much of a product sample could be linked.
 
 This repository presents the R product-matching workflow from my research assistantship with Professor Youngeun Lee at Boston College on food reformulation and retail sales. The demonstration follows my research methodology for UPC/GTIN normalization, product joins, and post-join validation. I use **synthetic USDA-style and Nielsen-style records** in place of the original research data. I packaged the workflow with portable CSV inputs, automated checks, and reproducible outputs. The documented fallback thresholds and benchmark are specific to this demonstration.
