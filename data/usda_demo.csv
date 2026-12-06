@@ -1,0 +1,103 @@
+product_id,gtin,modified_date,category,description,size_g
+U-invalid,00073100211059,2024-02-30,Dairy,Sunrise cream,large
+U065,073100210655,2024-06-01,Snacks,Mason sesame crackers lot 65,160
+U054,00073100210549,2024-06-01,Frozen,Harvest vegetable stew lot 54,405
+U024,0073100210242,2024-06-01,Dairy,Clover plain yogurt lot 24,220
+U041,0073100210419,2024-06-01,Frozen,Mason vegetable stew lot 41,220
+U011,00073100210112,2024-06-01,Beverages,Orchard apple soda lot 11,160
+U070,073100210709,2024-06-01,Snacks,Harvest sesame crackers lot 70,405
+U071,073100210716,2024-06-01,Snacks,Orchard sesame crackers lot 71,310
+U-missing-date,00073100211126,,Beverages,Date-less lemonade,250
+U062,00073100210624,2024-06-01,Snacks,Harvest sesame crackers lot 62,405
+U021,00073100210211,2024-06-01,Dairy,Mason plain yogurt lot 21,220
+U029,00073100210297,2024-06-01,Dairy,Mason plain yogurt lot 29,405
+U066,00073100210662,2024-06-01,Snacks,Harvest sesame crackers lot 66,220
+U074,0073100210747,2024-06-01,Snacks,Harvest sesame crackers lot 74,160
+U053,073100210532,2024-06-01,Frozen,Mason vegetable stew lot 53,220
+U042,0073100210426,2024-06-01,Frozen,Harvest vegetable stew lot 42,310
+U050,00073100210501,2024-06-01,Frozen,Harvest vegetable stew lot 50,220
+U023,00073100210235,2024-06-01,Dairy,Orchard plain yogurt lot 23,310
+U007,0073100210075,2024-06-01,Beverages,Orchard apple soda lot 07,220
+U075,00073100210754,2024-06-01,Snacks,Orchard sesame crackers lot 75,310
+U034,0073100210341,2024-06-01,Dairy,Harvest plain yogurt lot 34,310
+U080,073100210808,2024-06-01,Snacks,Clover sesame crackers lot 80,310
+U081,073100210815,2024-06-01,Snacks,Mason sesame crackers lot 81,405
+U022,0073100210228,2024-06-01,Dairy,Harvest plain yogurt lot 22,310
+U076,073100210761,2024-06-01,Snacks,Clover sesame crackers lot 76,220
+U010,073100210105,2024-06-01,Beverages,Harvest apple soda lot 10,405
+U-conflict,00073100211010,2024-06-01,Dairy,Stone plain kefir,480
+U064,0073100210648,2024-06-01,Snacks,Clover sesame crackers lot 64,405
+U-version,00073100211041,2024-06-01,Snacks,Tide olive chips,170
+U018,00073100210181,2024-06-01,Dairy,Harvest plain yogurt lot 18,160
+U020,0073100210204,2024-06-01,Dairy,Clover plain yogurt lot 20,310
+U035,00073100210358,2024-06-01,Dairy,Orchard plain yogurt lot 35,220
+U001,00073100211140,2023-12-01,Beverages,Mason apple soda lot 01,310
+U060,00073100210600,2024-06-01,Snacks,Clover sesame crackers lot 60,220
+U037,00073100210372,2024-06-01,Frozen,Mason vegetable stew lot 37,310
+U059,00073100210594,2024-06-01,Snacks,Orchard sesame crackers lot 59,220
+U-conflict,00073100211027,2024-06-01,Dairy,Stone unsweetened kefir,480
+U068,073100210686,2024-06-01,Snacks,Clover sesame crackers lot 68,160
+U036,0073100210365,2024-06-01,Dairy,Clover plain yogurt lot 36,160
+U032,073100210327,2024-06-01,Dairy,Clover plain yogurt lot 32,220
+U-collision-A,00073100211034,2024-06-01,Frozen,Cedar red beans,500
+U045,0073100210457,2024-06-01,Frozen,Mason vegetable stew lot 45,405
+U005,0073100210051,2024-06-01,Beverages,Mason apple soda lot 05,220
+U002,073100210020,2024-06-01,Beverages,Harvest apple soda lot 02,160
+U-ambiguous,00073100211089,2024-06-01,Snacks,Orchard honey oat bar,196
+U028,073100210280,2024-06-01,Dairy,Clover plain yogurt lot 28,160
+U057,0073100210570,2024-06-01,Frozen,Mason vegetable stew lot 57,310
+U079,0073100210792,2024-06-01,Snacks,Orchard sesame crackers lot 79,310
+U067,00073100210679,2024-06-01,Snacks,Orchard sesame crackers lot 67,405
+U002,073100210020,2024-06-01,Beverages,Harvest apple soda lot 02,160
+U052,0073100210525,2024-06-01,Frozen,Clover vegetable stew lot 52,405
+U082,00073100210822,2024-06-01,Snacks,Harvest sesame crackers lot 82,405
+U016,073100210167,2024-06-01,Beverages,Clover apple soda lot 16,160
+U061,00073100210617,2024-06-01,Snacks,Mason sesame crackers lot 61,160
+U027,00073100210273,2024-06-01,Dairy,Orchard plain yogurt lot 27,160
+U025,0073100210259,2024-06-01,Dairy,Mason plain yogurt lot 25,160
+U013,073100210136,2024-06-01,Beverages,Mason apple soda lot 13,160
+U-no-overlap,00073100211096,2024-06-01,Snacks,River sesame pretzels,197
+U077,073100210778,2024-06-01,Snacks,Mason sesame crackers lot 77,405
+U008,0073100210082,2024-06-01,Beverages,Clover apple soda lot 08,405
+U-indicator,10073100211116,2024-06-01,Frozen,Bulk case of basil pasta,910
+U038,073100210389,2024-06-01,Frozen,Harvest vegetable stew lot 38,160
+U063,073100210631,2024-06-01,Snacks,Orchard sesame crackers lot 63,310
+U083,073100210839,2024-06-01,Snacks,Orchard sesame crackers lot 83,405
+U044,0073100210440,2024-06-01,Frozen,Clover vegetable stew lot 44,405
+U-fuzzy,00073100211072,2024-06-01,Snacks,Cedar rosemary sea salt crisps,195
+U026,00073100210266,2024-06-01,Dairy,Harvest plain yogurt lot 26,405
+U056,0073100210563,2024-06-01,Frozen,Clover vegetable stew lot 56,405
+U-malformed,000 123X567905,2024-06-01,Beverages,Bottled tea,310
+U-collision-B,073100211034,2024-06-01,Frozen,Cedar white beans,500
+U040,00073100210402,2024-06-01,Frozen,Clover vegetable stew lot 40,405
+U017,0073100210174,2024-06-01,Beverages,Mason apple soda lot 17,160
+U009,0073100210099,2024-06-01,Beverages,Mason apple soda lot 09,405
+U033,073100210334,2024-06-01,Dairy,Mason plain yogurt lot 33,160
+U-expired-exact,00073100211102,2024-06-01,Beverages,Pear fizz,198
+U-missing-date,00073100211133,,Beverages,Date-less limeade,250
+U078,0073100210785,2024-06-01,Snacks,Harvest sesame crackers lot 78,310
+U051,00073100210518,2024-06-01,Frozen,Orchard vegetable stew lot 51,310
+U031,073100210310,2024-06-01,Dairy,Orchard plain yogurt lot 31,220
+U043,073100210433,2024-06-01,Frozen,Orchard vegetable stew lot 43,160
+U069,073100210693,2024-06-01,Snacks,Mason sesame crackers lot 69,310
+U003,0073100210037,2024-06-01,Beverages,Orchard apple soda lot 03,220
+U048,00073100210488,2024-06-01,Frozen,Clover vegetable stew lot 48,220
+U001,00073100210013,2024-06-01,Beverages,Mason apple soda lot 01,310
+U012,0073100210129,2024-06-01,Beverages,Clover apple soda lot 12,160
+U014,073100210143,2024-06-01,Beverages,Harvest apple soda lot 14,220
+U055,00073100210556,2024-06-01,Frozen,Orchard vegetable stew lot 55,220
+U019,073100210198,2024-06-01,Dairy,Orchard plain yogurt lot 19,220
+U058,0073100210587,2024-06-01,Frozen,Harvest vegetable stew lot 58,310
+U006,0073100210068,2024-06-01,Beverages,Harvest apple soda lot 06,220
+U039,0073100210396,2024-06-01,Frozen,Orchard vegetable stew lot 39,405
+U015,00073100210150,2024-06-01,Beverages,Orchard apple soda lot 15,310
+,00073100211065,2024-06-01,Snacks,Garden chips,170
+U072,0073100210723,2024-06-01,Snacks,Clover sesame crackers lot 72,405
+U073,00073100210730,2024-06-01,Snacks,Mason sesame crackers lot 73,220
+U030,00073100210303,2024-06-01,Dairy,Harvest plain yogurt lot 30,220
+U-missing,,2024-06-01,,Mint seltzer,250
+U004,073100210044,2024-06-01,Beverages,Clover apple soda lot 04,160
+U049,0073100210495,2024-06-01,Frozen,Mason vegetable stew lot 49,220
+U047,0073100210471,2024-06-01,Frozen,Orchard vegetable stew lot 47,220
+U084,0073100210846,2024-06-01,Snacks,Clover sesame crackers lot 84,220
+U046,0073100210464,2024-06-01,Frozen,Harvest vegetable stew lot 46,160

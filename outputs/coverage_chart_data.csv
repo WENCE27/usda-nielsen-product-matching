@@ -1,0 +1,13 @@
+category,pass,coverage
+Beverages,Raw USDA GTIN,10
+Dairy,Raw USDA GTIN,33.333333333333336
+Frozen,Raw USDA GTIN,24
+Snacks,Raw USDA GTIN,26.666666666666668
+Unspecified,Raw USDA GTIN,0
+Overall,Raw USDA GTIN,23.711340206185568
+Beverages,Validated GTIN-14,75
+Dairy,Validated GTIN-14,80.95238095238095
+Frozen,Validated GTIN-14,68
+Snacks,Validated GTIN-14,76.66666666666667
+Unspecified,Validated GTIN-14,0
+Overall,Validated GTIN-14,74.22680412371135
