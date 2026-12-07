@@ -13,26 +13,34 @@ page1 <- c(
   '# https://github.com/WENCE27/usda-nielsen-product-matching',
   'library(dplyr)', 'library(ggplot2)',
   'source("R/project.R")', 'load_project()', '',
-  '# Apply alternating GS1 weights from the rightmost body digit.',
+  '# Apply GS1 weights from the right to compute a check digit.',
   function_source("R/gtin.R", "append_check_digit"), '',
+  '# Left-pad to a common width and verify the original check digit.',
   function_source("R/gtin.R", "normalize_gtin"),
+  '# Test a known check digit, leading-zero padding, and a corrupted code.',
   'stopifnot(append_check_digit("0001234567890") == "00012345678905",',
   '          normalize_gtin("012345678905") == "00012345678905",',
-  '          is.na(normalize_gtin("012345678906")))', '',
+  '          is.na(normalize_gtin("012345678906")))',
+  '# Rank dated records ahead of undated ones and keep ties for review.',
   function_source("R/matching.R", "rank_usda_records"), '',
   'usda <- read_usda("data/usda_demo.csv")',
   'nielsen <- read_nielsen("data/nielsen_demo.csv")',
   'products <- prepare_usda(usda) # Uses the ranking above and flags ties.',
-  'lookup <- prepare_lookup(nielsen) # Withholds conflicting GTIN keys.', '',
+  'lookup <- prepare_lookup(nielsen) # Withholds conflicting GTIN keys.',
+  '# A unique lookup and a left join preserve the eligible products.',
   function_source("R/matching.R", "join_codes")
 )
 
 page2 <- c(
-  function_source("R/matching.R", "coverage_matches"), '',
-  function_source("R/coverage.R", "coverage"), '',
+  '# Compare raw USDA strings with validated keys under the same date rules.',
+  function_source("R/matching.R", "coverage_matches"),
+  '# Keep every eligible product in the denominator, including unmatched rows.',
+  function_source("R/coverage.R", "coverage"),
+  '# Group bars by category to compare the two passes side by side.',
   function_source("R/coverage.R", "plot_coverage"), '',
   'matches <- coverage_matches(products$products, lookup$lookup)',
   'summary <- coverage_summary(matches)',
+  '# Report missing keys, conflicts, and date rejections alongside coverage.',
   'qc <- quality_diagnostics(usda, nielsen, products, lookup, matches)',
   'cat(supplement_report(summary, qc), sep = "\\n")',
   'chart_data <- coverage_chart_data(summary)',
@@ -109,14 +117,14 @@ header("Product Matching and Data Quality Validation in R",
        c("This excerpt adapts a USDA-Nielsen research workflow to synthetic product records.",
          "CSV readers keep identifiers as text and parse dates and weights. Run from the project root."),
        title_size = 20.5)
-code_panel(page1, 648, 10.6, 10)
+code_panel(page1, 648, 10.25, 9.7)
 footer(1)
 
 grid.newpage()
 header("Joining records and measuring coverage",
        c("Both passes use the same validated Nielsen GTIN-14 lookup and apply its version-date rules.",
          "Coverage measures the share of eligible USDA products linked under each rule."))
-end_code <- code_panel(page2, 648, 10.6, 10)
+end_code <- code_panel(page2, 648, 9.9, 9.5)
 label("R output and quality checks", 47, end_code - 14, 10, "bold", accent)
 for (i in seq_along(output)) {
   label(output[i], 58, end_code - 19 - 12 * i, 9.7, family = code_font)
